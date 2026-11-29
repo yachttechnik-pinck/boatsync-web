@@ -378,3 +378,33 @@ footer { border-top: 1px solid var(--line); padding: 64px 0 40px; margin-top: cl
   .lang { order: 2; padding: 9px 14px 9px 11px; font-size: 16px; }
   .menu-btn { order: 3; }
 }
+
+/* ---------- Kontaktformular ---------- */
+.contact-form { margin-top: 40px; display: grid; gap: 18px; }
+.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.field { display: grid; gap: 8px; }
+.field > span { font-size: 14px; font-weight: 500; color: var(--text-2); }
+.field input, .field select, .field textarea {
+  width: 100%; font: 400 16px/1.5 "Inter", sans-serif; color: var(--text);
+  background: var(--ink-2); border: 1px solid var(--line-2); border-radius: 12px;
+  padding: 13px 15px; transition: border-color .2s, box-shadow .2s;
+}
+.field textarea { resize: vertical; min-height: 160px; }
+.field select { appearance: none; -webkit-appearance: none; cursor: pointer;
+  background-image: linear-gradient(45deg, transparent 50%, var(--text-2) 50%), linear-gradient(135deg, var(--text-2) 50%, transparent 50%);
+  background-position: calc(100% - 22px) 55%, calc(100% - 16px) 55%; background-size: 6px 6px; background-repeat: no-repeat; padding-right: 44px; }
+.field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--sea); box-shadow: 0 0 0 3px var(--sea-dim); }
+.consent { display: flex; gap: 12px; align-items: flex-start; font-size: 15px; color: var(--text-2); cursor: pointer; }
+.consent input { width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--sea); flex: none; }
+.form-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 6px; }
+.form-actions .btn { border: 0; cursor: pointer; font-size: 16px; padding: 15px 26px; }
+.form-actions .btn:disabled { opacity: .6; cursor: wait; }
+.form-status { margin: 0; font-size: 15px; color: var(--text-2); }
+.form-status.ok { color: var(--sea); }
+.form-status.err { color: var(--amber); }
+.hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.contact-alt { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; margin-top: 56px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.contact-alt div { background: var(--ink-2); padding: 18px 22px; }
+.contact-alt span { display: block; font-size: 12.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--text-3); margin-bottom: 6px; }
+.contact-alt a { font-size: 15px; word-break: break-word; }
+@media (max-width: 640px) { .field-row, .contact-alt { grid-template-columns: 1fr; } }

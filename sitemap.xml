@@ -8,4 +8,6 @@
   <url><loc>https://boatsync.cloud/en/imprint/</loc><xhtml:link rel="alternate" hreflang="de" href="https://boatsync.cloud/impressum/"/><xhtml:link rel="alternate" hreflang="en" href="https://boatsync.cloud/en/imprint/"/></url>
   <url><loc>https://boatsync.cloud/datenschutz/</loc><xhtml:link rel="alternate" hreflang="de" href="https://boatsync.cloud/datenschutz/"/><xhtml:link rel="alternate" hreflang="en" href="https://boatsync.cloud/en/privacy/"/></url>
   <url><loc>https://boatsync.cloud/en/privacy/</loc><xhtml:link rel="alternate" hreflang="de" href="https://boatsync.cloud/datenschutz/"/><xhtml:link rel="alternate" hreflang="en" href="https://boatsync.cloud/en/privacy/"/></url>
+  <url><loc>https://boatsync.cloud/kontakt/</loc><xhtml:link rel="alternate" hreflang="de" href="https://boatsync.cloud/kontakt/"/><xhtml:link rel="alternate" hreflang="en" href="https://boatsync.cloud/en/contact/"/></url>
+  <url><loc>https://boatsync.cloud/en/contact/</loc><xhtml:link rel="alternate" hreflang="de" href="https://boatsync.cloud/kontakt/"/><xhtml:link rel="alternate" hreflang="en" href="https://boatsync.cloud/en/contact/"/></url>
 </urlset>
