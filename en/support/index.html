@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support – boatsync</title>
+<meta name="description" content="Help with BoatSync and the Onboard Battery app: connection, calibration, contact.">
+<meta name="theme-color" content="#070a0d">
+<link rel="canonical" href="https://boatsync.cloud/en/support/">
+<link rel="alternate" hreflang="de" href="https://boatsync.cloud/support/">
+<link rel="alternate" hreflang="en" href="https://boatsync.cloud/en/support/">
+<link rel="alternate" hreflang="x-default" href="https://boatsync.cloud/support/">
+<link rel="icon" href="../../assets/img/icon-boatsync.png">
+<link rel="apple-touch-icon" href="../../assets/img/icon-boatsync.png">
+<link rel="stylesheet" href="../../assets/site.css?v=4">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../../en/" aria-label="boatsync home">
+      <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <circle cx="16" cy="16" r="12.5" stroke="#26313b" stroke-width="3"/>
+        <path d="M16 3.5a12.5 12.5 0 0 1 9.6 4.5" stroke="#38d39f" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="25.6" cy="8" r="2.6" fill="#3ec1f8"/>
+        <path d="M16 9.5c1.9 2.6 2.6 5.6 2.6 8.6 0 2-.3 3.6-.6 4.4h-4c-.3-.8-.6-2.4-.6-4.4 0-3 .7-6 2.6-8.6z" fill="#e8eef2"/>
+      </svg>
+      <span class="brand-word">boatsync<span>.cloud</span></span>
+    </a>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav-links" id="nav-links">
+      <a href="../../en/#apps">Apps</a>
+      <a href="../../en/#boatsync">BoatSync</a>
+      <a href="../../en/#battery">Onboard Battery</a>
+      <a href="../../en/#principles">Principles</a>
+      <a href="../../en/support/">Support</a>
+      <a class="lang" href="../../support/" hreflang="de" lang="de" title="Deutsch">DE</a>
+      <a class="nav-cta" href="../../en/#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="content" class="legal">
+  <div class="wrap">
+    <span class="eyebrow">Support</span>
+    <h1>How can we help?</h1>
+    <p class="lead">Most questions can be answered with the tips below. If not, write to us: we reply personally, usually within two working days. You are welcome to write in English.</p>
+    <div class="hero-actions" style="margin-top: 28px">
+      <a class="btn btn-primary" href="mailto:support@boatsync.cloud?subject=Support">support@boatsync.cloud</a>
+    </div>
+
+    <h2>BoatSync does not connect to the instruments</h2>
+    <ul>
+      <li>Your iPhone must be on the <strong>boat's Wi-Fi</strong>, not on mobile data or a marina Wi-Fi.</li>
+      <li>In iOS Settings under Privacy › <strong>Local Network</strong>, BoatSync must be allowed.</li>
+      <li>On the chartplotter or gateway, <strong>NMEA 0183 output over Wi-Fi</strong> must be enabled. TCP port 10110 is common.</li>
+      <li>In the <strong>Sources</strong> tab, “Scan network” starts a search. The diagnostics dialog shows which addresses were checked.</li>
+    </ul>
+
+    <h2>Values are missing or show a dash</h2>
+    <p>A dash means no current reading is arriving for that value. Check that the sensor is active on your network and that your source sends the corresponding NMEA sentence. In the Sources tab you can set which source takes priority for each measurement.</p>
+
+    <h2>Trying it out without a boat</h2>
+    <p>Sources tab › “Play log file” starts the built-in demo passage. In the logbook, “+” › “Load demo sailing days” loads example days that work with all calibrations.</p>
+
+    <h2>Calibration: which sign?</h2>
+    <p>Chartplotters and processors use different sign conventions. BoatSync therefore asks in its settings how your device interprets a correction value, and warns you until this has been checked. After entering a value, a short check run in the before/after view shows whether the direction is right.</p>
+
+    <h2>Onboard Battery cannot find my battery</h2>
+    <ul>
+      <li>Bluetooth must be switched on and allowed for the app in iOS Settings.</li>
+      <li>Many batteries only allow <strong>one Bluetooth connection</strong> at a time. Close the manufacturer's app completely.</li>
+      <li>If the search shows “not yet supported”, the protocol was recognised but a driver is still missing. Send us the model and manufacturer and we will add it.</li>
+    </ul>
+
+    <h2>What to include in a support email</h2>
+    <div class="card">
+      <ul style="margin: 0">
+        <li>App and version (Settings › About)</li>
+        <li>iPhone model and iOS version</li>
+        <li>Onboard electronics or battery, with model</li>
+        <li>What you expected and what happened, ideally with a screenshot</li>
+        <li>For connection issues: an NMEA raw log from the logbook helps us a lot</li>
+      </ul>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="../../en/"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <circle cx="16" cy="16" r="12.5" stroke="#26313b" stroke-width="3"/>
+        <path d="M16 3.5a12.5 12.5 0 0 1 9.6 4.5" stroke="#38d39f" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="25.6" cy="8" r="2.6" fill="#3ec1f8"/>
+        <path d="M16 9.5c1.9 2.6 2.6 5.6 2.6 8.6 0 2-.3 3.6-.6 4.4h-4c-.3-.8-.6-2.4-.6-4.4 0-3 .7-6 2.6-8.6z" fill="#e8eef2"/>
+      </svg><span class="brand-word">boatsync<span>.cloud</span></span></a>
+        <p>Apps for sailors and boat owners. A brand of Yachttechnik Pinck.</p>
+      </div>
+      <div><h4>Apps</h4><ul><li><a href="../../en/#boatsync">BoatSync</a></li><li><a href="../../en/#battery">Onboard Battery</a></li></ul></div>
+      <div><h4>Help</h4><ul><li><a href="../../en/support/">Support</a></li><li><a href="../../en/#faq">FAQ</a></li><li><a href="mailto:support@boatsync.cloud">support@boatsync.cloud</a></li><li><a href="mailto:info@boatsync.cloud">info@boatsync.cloud</a></li></ul></div>
+      <div><h4>Legal</h4><ul><li><a href="../../en/imprint/">Legal notice</a></li><li><a href="../../en/privacy/">Privacy policy</a></li><li><a href="../../en/imprint/#disclaimer">Disclaimer</a></li><li><a href="../../support/" hreflang="de" lang="de">Deutsche Version</a></li></ul></div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Yachttechnik Pinck</span>
+      <span>All manufacturer and product names mentioned are trademarks of their respective owners and are used for descriptive purposes only.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../assets/site.js?v=4"></script>
+</body>
+</html>

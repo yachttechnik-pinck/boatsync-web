@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://boatsync.cloud/</loc></url>
-  <url><loc>https://boatsync.cloud/support/</loc></url>
-  <url><loc>https://boatsync.cloud/impressum/</loc></url>
-  <url><loc>https://boatsync.cloud/datenschutz/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://boatsync.cloud/</loc><xhtml:link rel="alternate" hreflang="de" href="https://boatsync.cloud/"/><xhtml:link rel="alternate" hreflang="en" href="https://boatsync.cloud/en/"/></url>
+  <url><loc>https://boatsync.cloud/en/</loc><xhtml:link rel="alternate" hreflang="de" href="https://boatsync.cloud/"/><xhtml:link rel="alternate" hreflang="en" href="https://boatsync.cloud/en/"/></url>
+  <url><loc>https://boatsync.cloud/support/</loc><xhtml:link rel="alternate" hreflang="de" href="https://boatsync.cloud/support/"/><xhtml:link rel="alternate" hreflang="en" href="https://boatsync.cloud/en/support/"/></url>
+  <url><loc>https://boatsync.cloud/en/support/</loc><xhtml:link rel="alternate" hreflang="de" href="https://boatsync.cloud/support/"/><xhtml:link rel="alternate" hreflang="en" href="https://boatsync.cloud/en/support/"/></url>
+  <url><loc>https://boatsync.cloud/impressum/</loc><xhtml:link rel="alternate" hreflang="de" href="https://boatsync.cloud/impressum/"/><xhtml:link rel="alternate" hreflang="en" href="https://boatsync.cloud/en/imprint/"/></url>
+  <url><loc>https://boatsync.cloud/en/imprint/</loc><xhtml:link rel="alternate" hreflang="de" href="https://boatsync.cloud/impressum/"/><xhtml:link rel="alternate" hreflang="en" href="https://boatsync.cloud/en/imprint/"/></url>
+  <url><loc>https://boatsync.cloud/datenschutz/</loc><xhtml:link rel="alternate" hreflang="de" href="https://boatsync.cloud/datenschutz/"/><xhtml:link rel="alternate" hreflang="en" href="https://boatsync.cloud/en/privacy/"/></url>
+  <url><loc>https://boatsync.cloud/en/privacy/</loc><xhtml:link rel="alternate" hreflang="de" href="https://boatsync.cloud/datenschutz/"/><xhtml:link rel="alternate" hreflang="en" href="https://boatsync.cloud/en/privacy/"/></url>
 </urlset>

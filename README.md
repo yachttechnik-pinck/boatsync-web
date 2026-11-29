@@ -10,6 +10,9 @@ Statisches HTML/CSS/JS ohne Build-Schritt. Schriften (Inter, Barlow Semi Condens
 - `impressum/` – Impressum und Haftungshinweis
 - `datenschutz/` – Datenschutzerklärung
 - `support/` – Support (auch Support-URL im App Store)
+- `en/` – englische Fassung: `en/`, `en/support/`, `en/imprint/`, `en/privacy/` (Sprachumschalter DE/EN in der Navigation, hreflang-Verweise im Kopf jeder Seite)
+
+Inhaltliche Änderungen immer in beiden Sprachen nachziehen.
 
 ## Lokal ansehen
 

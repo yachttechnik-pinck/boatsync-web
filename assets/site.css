@@ -352,3 +352,14 @@ footer { border-top: 1px solid var(--line); padding: 64px 0 40px; margin-top: cl
 .skip { position: absolute; left: -9999px; }
 .skip:focus { left: 16px; top: 12px; z-index: 100; background: var(--text); color: var(--ink); padding: 8px 12px; border-radius: 8px; }
 :focus-visible { outline: 2px solid var(--sea); outline-offset: 3px; border-radius: 6px; }
+
+/* Sprachumschalter */
+.nav-links a.lang {
+  font: 600 13px/1 var(--num); letter-spacing: .08em; color: var(--text-3);
+  padding: 7px 9px; border-radius: 8px; border: 1px solid var(--line);
+}
+.nav-links a.lang:hover { color: var(--text); border-color: var(--line-2); }
+@media (max-width: 860px) {
+  .nav-links a.lang { border: 0; border-bottom: 1px solid var(--line); border-radius: 0; padding: 13px 0; font-size: 0; letter-spacing: 0; }
+  .nav-links a.lang::after { content: attr(title); font: 400 16px/1.6 "Inter", sans-serif; color: var(--text-2); }
+}
