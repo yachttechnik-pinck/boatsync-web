@@ -353,13 +353,20 @@ footer { border-top: 1px solid var(--line); padding: 64px 0 40px; margin-top: cl
 .skip:focus { left: 16px; top: 12px; z-index: 100; background: var(--text); color: var(--ink); padding: 8px 12px; border-radius: 8px; }
 :focus-visible { outline: 2px solid var(--sea); outline-offset: 3px; border-radius: 6px; }
 
-/* Sprachumschalter */
-.nav-links a.lang {
-  font: 600 13px/1 var(--num); letter-spacing: .08em; color: var(--text-3);
-  padding: 7px 9px; border-radius: 8px; border: 1px solid var(--line);
+/* Sprachumschalter: ganz rechts, in Akzentfarbe, auf dem Handy neben dem Menü */
+.nav .wrap { gap: 14px; }
+.brand { margin-right: auto; }
+.lang {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 11px 17px 11px 14px; border-radius: 999px;
+  font: 600 17px/1 var(--num); letter-spacing: .08em; text-decoration: none;
+  color: var(--sea); background: var(--sea-dim);
+  border: 1px solid rgba(56, 211, 159, .45);
+  transition: background .2s, border-color .2s, color .2s;
 }
-.nav-links a.lang:hover { color: var(--text); border-color: var(--line-2); }
+.lang svg { width: 20px; height: 20px; }
+.lang:hover { background: rgba(56, 211, 159, .24); border-color: var(--sea); color: #5fe3b5; }
 @media (max-width: 860px) {
-  .nav-links a.lang { border: 0; border-bottom: 1px solid var(--line); border-radius: 0; padding: 13px 0; font-size: 0; letter-spacing: 0; }
-  .nav-links a.lang::after { content: attr(title); font: 400 16px/1.6 "Inter", sans-serif; color: var(--text-2); }
+  .lang { order: 2; padding: 9px 14px 9px 11px; font-size: 16px; }
+  .menu-btn { order: 3; }
 }
