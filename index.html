@@ -13,7 +13,7 @@
 <meta property="og:description" content="Bordinstrumente, Logbuch und Kalibrierung auf dem iPhone. Privat, ohne Konto.">
 <meta property="og:image" content="https://boatsync.cloud/assets/img/1_live.jpg">
 <meta property="og:url" content="https://boatsync.cloud/">
-<link rel="stylesheet" href="assets/site.css?v=2">
+<link rel="stylesheet" href="assets/site.css?v=3">
 </head>
 <body>
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
@@ -218,7 +218,7 @@
       <div class="source reveal">
         <span class="proto">TCP · UDP</span>
         <h3>NMEA 0183 im Bord-WLAN</h3>
-        <p>Läuft mit jedem NMEA-0183-Server, etwa am Kartenplotter oder einem Gateway. Netzsuche inklusive.</p>
+        <p>Läuft mit jedem NMEA-0183-Server im Bord-WLAN, ob Kartenplotter oder WLAN-Gateway am NMEA-2000- oder NMEA-0183-Netz. Netzsuche inklusive.</p>
       </div>
       <div class="source reveal">
         <span class="proto">WEBSOCKET</span>
@@ -229,6 +229,21 @@
         <span class="proto">FAILOVER</span>
         <h3>Mehrere Quellen, eine Anzeige</h3>
         <p>Quellenwahl je Messgröße, mit automatischer Reserve, wenn eine Quelle ausfällt. BoatSync liest nur und schreibt nichts ins Bordnetz.</p>
+      </div>
+    </div>
+
+    <div class="gateway reveal">
+      <div class="gateway-text">
+        <span class="proto">WLAN-GATEWAYS</span>
+        <h3>Kein Plotter mit WLAN? Ein Gateway genügt.</h3>
+        <p>Viele Boote haben ein NMEA-2000- oder NMEA-0183-Netz, aber keinen Plotter mit WLAN. Dafür gibt es eine ganze Reihe kleiner WLAN-Gateways und Bordserver. Sie hängen am Instrumentennetz, spannen ein eigenes WLAN auf oder treten deinem bei und geben die Daten als NMEA 0183 über TCP oder UDP aus. Genau das liest BoatSync.</p>
+      </div>
+      <div class="gateway-list">
+        <span class="gateway-lbl">Zum Beispiel von</span>
+        <div class="brands">
+          <span>Yacht Devices</span><span>Actisense</span><span>Digital Yacht</span><span>Quark-elec</span><span>Vesper</span><span>Signal K / OpenPlotter</span><span>Plotter mit WLAN-Ausgabe</span>
+        </div>
+        <p class="gateway-note">Wichtig ist nur, dass das Gerät NMEA 0183 über TCP oder UDP ins WLAN sendet. Bei Gateways am NMEA-2000-Netz heißt die Einstellung meist „NMEA-0183-Umwandlung“ oder „NMEA 0183 über WLAN“.</p>
       </div>
     </div>
   </div>
@@ -345,7 +360,7 @@
     <div class="faq reveal">
       <details>
         <summary>Mit welcher Bordelektronik funktioniert BoatSync?</summary>
-        <p>Mit jedem Gerät, das NMEA-0183-Daten über TCP oder UDP ins Bord-WLAN sendet, zum Beispiel viele Kartenplotter und WLAN-Gateways. Getestet ist BoatSync mit B&amp;G Zeus, Vulcan und H5000. Den H5000-Prozessor kann BoatSync zusätzlich direkt abfragen.</p>
+        <p>Mit jedem Gerät, das NMEA-0183-Daten über TCP oder UDP ins Bord-WLAN sendet, zum Beispiel viele Kartenplotter und WLAN-Gateways am NMEA-2000- oder NMEA-0183-Netz, etwa von Yacht Devices, Actisense, Digital Yacht oder Quark-elec, sowie Signal-K-Server. Getestet ist BoatSync mit B&amp;G Zeus, Vulcan und H5000. Den H5000-Prozessor kann BoatSync zusätzlich direkt abfragen.</p>
       </details>
       <details>
         <summary>Brauche ich ein Konto oder eine Internetverbindung?</summary>
@@ -418,11 +433,11 @@
     </div>
     <div class="foot-bottom">
       <span>© 2026 Yachttechnik Pinck</span>
-      <span>B&amp;G, Zeus, Vulcan und H5000 sowie die genannten Batteriemarken sind Marken ihrer Inhaber und werden nur beschreibend genannt.</span>
+      <span>Alle genannten Hersteller- und Produktnamen sind Marken ihrer Inhaber und werden nur beschreibend genannt.</span>
     </div>
   </div>
 </footer>
 
-<script src="assets/site.js?v=2"></script>
+<script src="assets/site.js?v=3"></script>
 </body>
 </html>
