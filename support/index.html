@@ -70,15 +70,31 @@
     <ul>
       <li>Bluetooth muss eingeschaltet und der App in den iOS-Einstellungen erlaubt sein.</li>
       <li>Viele Batterien erlauben nur <strong>eine Bluetooth-Verbindung</strong> gleichzeitig. Schließe die Hersteller-App vollständig.</li>
-      <li>Steht in der Suche „noch nicht unterstützt“, wurde das Protokoll erkannt, ein Treiber fehlt aber noch. Schreib uns Modell und Hersteller, dann nehmen wir es auf.</li>
+      <li>Die Suche zeigt zunächst nur Geräte, die wie eine Batterie aussehen. Fehlt deine, schalte <strong>„alle Geräte“</strong> ein und tippe sie an.</li>
+      <li>Wird sie nicht erkannt oder steht dort „noch nicht unterstützt“, tippe auf <strong>„Per Mail an den Support senden“</strong>. Die App erstellt einen Diagnosebericht; trag Marke und Modell ein, dann können wir die Batterie meist schnell einbauen.</li>
     </ul>
+
+    <h2>Victron-Geräte verbinden</h2>
+    <p>SmartShunt, BMV, Victron-Lithium-Batterien, Lynx Smart BMS, Phoenix-Wechselrichter und MultiPlus senden ihre Werte verschlüsselt („Instant Readout“). Die App braucht dafür einmal den Schlüssel des Geräts:</p>
+    <ul>
+      <li>In <strong>VictronConnect</strong> das Gerät öffnen › Zahnrad › ⋮ › <strong>Produktinfo</strong>.</li>
+      <li><strong>„Instant Readout via Bluetooth“</strong> einschalten, bei „Instant Readout Details“ auf <strong>Anzeigen</strong> tippen und den Schlüssel kopieren.</li>
+      <li>In der Bordbatterie-App auf „+“ tippen, das Victron-Gerät wählen und den Schlüssel einfügen. Darunter erscheinen sofort die Live-Werte.</li>
+    </ul>
+    <p>Die App liest nur mit und braucht keine Verbindung, VictronConnect kann gleichzeitig geöffnet sein. Der Schlüssel bleibt auf deinem iPhone.</p>
+
+    <h2>Verlauf</h2>
+    <p>Die Bordbatterie-App zeichnet alle 10 Sekunden auf, solange sie geöffnet und verbunden ist, und hebt den Verlauf 7 Tage auf. Ereignisse wie „Laden gestartet“ oder „Voll geladen“ erscheinen als Markierung im Diagramm.</p>
+
+    <h2>Ausprobieren ohne Batterie</h2>
+    <p>In der Bordbatterie-App „+“ › „Demo-Batterie hinzufügen“ zeigt alle Ansichten mit simulierten Werten.</p>
 
     <h2>Was in eine Support-Mail gehört</h2>
     <div class="card">
       <ul style="margin: 0">
         <li>App und Version (Einstellungen › Über)</li>
         <li>iPhone-Modell und iOS-Version</li>
-        <li>Bordelektronik bzw. Batterie mit Modell</li>
+        <li>Bordelektronik bzw. Batterie mit Modell (bei der Bordbatterie am besten gleich den Diagnosebericht aus der App)</li>
         <li>Was du erwartet hast und was passiert ist, gern mit Bildschirmfoto</li>
         <li>Bei Verbindungsfragen: ein NMEA-Rohlog aus dem Logbuch hilft uns sehr</li>
       </ul>

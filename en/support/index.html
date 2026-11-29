@@ -73,8 +73,24 @@
     <ul>
       <li>Bluetooth must be switched on and allowed for the app in iOS Settings.</li>
       <li>Many batteries only allow <strong>one Bluetooth connection</strong> at a time. Close the manufacturer's app completely.</li>
-      <li>If the search shows “not yet supported”, the protocol was recognised but a driver is still missing. Send us the model and manufacturer and we will add it.</li>
+      <li>The search first shows only devices that look like a battery. If yours is missing, switch on <strong>“alle Geräte”</strong> (all devices) and tap it.</li>
+      <li>If it is not recognised or shows “not yet supported”, tap <strong>“Per Mail an den Support senden”</strong> (send to support by mail). The app creates a diagnostic report; add brand and model, and we can usually add the battery quickly.</li>
     </ul>
+
+    <h2>Connecting Victron devices</h2>
+    <p>SmartShunt, BMV, Victron lithium batteries, Lynx Smart BMS, Phoenix inverters and MultiPlus send their values encrypted (“Instant Readout”). The app needs the device’s key once:</p>
+    <ul>
+      <li>In <strong>VictronConnect</strong>, open the device › gear icon › ⋮ › <strong>Product info</strong>.</li>
+      <li>Enable <strong>“Instant readout via Bluetooth”</strong>, tap <strong>Show</strong> next to “Instant readout details” and copy the key.</li>
+      <li>In the Onboard Battery app, tap “+”, choose the Victron device and paste the key. The live values appear right below.</li>
+    </ul>
+    <p>The app only listens and needs no connection, so VictronConnect can stay open. The key stays on your iPhone.</p>
+
+    <h2>History</h2>
+    <p>The Onboard Battery app records every 10 seconds while it is open and connected, and keeps the history for 7 days. Events such as “charging started” or “fully charged” appear as markers in the chart.</p>
+
+    <h2>Trying it without a battery</h2>
+    <p>In the Onboard Battery app, “+” › “Demo-Batterie hinzufügen” (add demo battery) shows all views with simulated values.</p>
 
     <h2>What to include in a support email</h2>
     <div class="card">
