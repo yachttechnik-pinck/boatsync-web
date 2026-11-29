@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://boatsync.cloud/sitemap.xml
