@@ -6,7 +6,7 @@ Statisches HTML/CSS/JS ohne Build-Schritt. Schriften (Inter, Barlow Semi Condens
 
 ## Seiten
 
-- `index.html` – Startseite (Apps, BoatSync, Bordbatterie, FAQ, Kontakt)
+- `index.html` – Startseite (Apps, BoatSync, Battery Monitor, FAQ, Kontakt)
 - `impressum/` – Impressum und Haftungshinweis
 - `datenschutz/` – Datenschutzerklärung
 - `support/` – Support (auch Support-URL im App Store)
