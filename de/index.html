@@ -103,13 +103,13 @@
         <div class="panel__text"><h3>Jeder Segeltag, aufgezeichnet</h3><p>Die Aufzeichnung startet auf Wunsch von selbst ab einem Knoten. Jeder Tag hat Dauer, Strecke und Höchstfahrt und lässt sich als CSV oder kompletter NMEA-Rohlog exportieren.</p></div>
       </div><div class="panel" role="tabpanel" id="tp-1" aria-labelledby="tab-1">
         <figure class="shot "><img src="../assets/img/3_kompass.jpg" alt="BoatSync Kompass-Ergebnis: Ausrichtungsfehler +2,5 Grad aus zwei Kreisen, Deviationsgüte mäßig" width="660" height="1434" loading="lazy" decoding="async"></figure>
-        <div class="panel__text"><h3>Kompass aus zwei Kreisen</h3><p>Fahr zwei Kreise unter Motor, BoatSync schätzt daraus den Strom und rechnet ihn heraus. Du bekommst den Ausrichtungsfehler und die Güte der Deviation.</p></div>
+        <div class="panel__text"><h3>Kompass aus zwei Kreisen</h3><p>Aus zwei Kreisen unter Motor schätzt BoatSync den Strom und rechnet ihn heraus. Du bekommst den Ausrichtungsfehler und die Güte der Deviation.</p></div>
       </div><div class="panel" role="tabpanel" id="tp-2" aria-labelledby="tab-2">
         <figure class="shot "><img src="../assets/img/4_twa.jpg" alt="BoatSync TWA-Korrektur: minus 2,5 Grad am Wind aus 11 Wenden, mit Tabelle nach Windstärke für die H5000" width="660" height="1434" loading="lazy" decoding="async"></figure>
         <div class="panel__text"><h3>Wahrer Wind aus Wenden und Halsen</h3><p>BoatSync vergleicht die Windrichtung vor und nach jedem Manöver. Heraus kommt ein Wert für den Plotter oder eine Tabelle nach Windstärke für den Performance-Prozessor.</p></div>
       </div><div class="panel" role="tabpanel" id="tp-3" aria-labelledby="tab-3">
         <figure class="shot "><img src="../assets/img/5_quellen.jpg" alt="BoatSync Datenquellen: Simulator und B&amp;G Zeus über TCP, mit bevorzugter Quelle je Wert" width="660" height="1434" loading="lazy" decoding="async"></figure>
-        <div class="panel__text"><h3>Mehrere Quellen, eine Anzeige</h3><p>Wähl die Quelle für jeden Wert. Fällt eine aus, übernimmt die nächste. BoatSync liest nur und schreibt nie ins Bordnetz.</p></div>
+        <div class="panel__text"><h3>Mehrere Quellen, eine Anzeige</h3><p>Für jeden Wert lässt sich die Quelle festlegen. Fällt eine aus, übernimmt die nächste. BoatSync liest nur und schreibt nie ins Bordnetz.</p></div>
       </div>
       </div>
     </div>
@@ -117,7 +117,7 @@
 
   <section class="section" aria-labelledby="read-h">
     <div class="container">
-      <div class="head head--split"><h3 class="h-sub" id="read-h">Was die Kalibrierung dir liefert</h3><p class="lead">Ein Wert je Sensor, und du siehst die Wirkung, bevor du ihn einträgst.</p></div>
+      <div class="head head--split"><h3 class="h-sub" id="read-h">Ergebnisse der Kalibrierung</h3><p class="lead">Ein Wert je Sensor, und du siehst die Wirkung, bevor du ihn einträgst.</p></div>
       <div class="panels"><div><h3>Kompass</h3><p class="reading">+2,5<small>°</small></p><p><strong>Ausrichtungsfehler.</strong> Aus zwei Kreisen unter Motor, Strom herausgerechnet.</p></div><div><h3>Logge</h3><p class="reading">×1,053</p><p><strong>Fahrtfaktor.</strong> Aus Gegenkursen, dadurch fällt der Querstrom heraus.</p></div><div><h3>Windgeber</h3><p class="reading">±<small>°</small></p><p><strong>Offset-Schätzung.</strong> Aus dem scheinbaren Windwinkel auf beiden Bugs bei gleicher Fahrt.</p></div><div><h3>Wahrer Wind</h3><p class="reading">−2,5<small>°</small></p><p><strong>TWA-Korrektur am Wind.</strong> Aus 11 Wenden, als Einzelwert oder Tabelle nach Windstärke.</p></div></div>
       <p class="caption">Beispielwerte aus dem Demo-Törn, der in der App eingebaut ist.</p>
     </div>
@@ -126,8 +126,8 @@
 
   <section class="section" aria-labelledby="never-h">
     <div class="container">
-      <div class="head"><h2 id="never-h">Was beide Apps nie tun</h2></div>
-      <ul class="rows"><li><h3>Ein Konto verlangen</h3><p>Keine Anmeldung, kein Tracking, keine Werbung. Deine Daten bleiben auf dem iPhone, bis du sie exportierst.</p></li><li><h3>Internet brauchen</h3><p>Battery Monitor nutzt Bluetooth, BoatSync das Bord-WLAN. Beide laufen auf See ohne Empfang.</p></li><li><h3>Einstellungen ändern</h3><p>Sie lesen nur. Batterie und Instrumente bleiben, wie sie sind.</p></li><li><h3>Zugelassene Instrumente ersetzen</h3><p>Sie sind Hilfen für Anzeige, Aufzeichnung und Auswertung, keine Navigationsinstrumente.</p></li></ul>
+      <div class="head"><h2 id="never-h">Grundsätze beider Apps</h2></div>
+      <ul class="rows"><li><h3>Kein Benutzerkonto</h3><p>Keine Registrierung, kein Tracking, keine Werbung. Deine Daten bleiben auf dem iPhone, bis du sie exportierst.</p></li><li><h3>Keine Internetverbindung erforderlich</h3><p>Battery Monitor nutzt Bluetooth, BoatSync das Bord-WLAN. Beide funktionieren auf See ohne Mobilfunkempfang.</p></li><li><h3>Ausschließlich lesender Zugriff</h3><p>Die Apps lesen nur Messwerte aus. Die Einstellungen von Batterie und Instrumenten bleiben unverändert.</p></li><li><h3>Kein Ersatz für zugelassene Instrumente</h3><p>Beide Apps unterstützen bei Anzeige, Aufzeichnung und Auswertung. Sie sind keine Navigationsinstrumente.</p></li></ul>
     </div>
   </section>
 </main>
