@@ -1,26 +1,28 @@
-// Menü auf dem Handy und sanftes Einblenden. Keine Cookies, kein Tracking.
+// boatsync.cloud: tab switcher. Without JavaScript every panel shows.
 (function () {
-  var btn = document.querySelector('.menu-btn');
-  var links = document.getElementById('nav-links');
-  if (btn && links) {
-    btn.addEventListener('click', function () {
-      var open = links.classList.toggle('open');
-      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  document.querySelectorAll('[data-switch]').forEach(function (box) {
+    var tabs = Array.prototype.slice.call(box.querySelectorAll('[role="tab"]'));
+    var panels = tabs.map(function (t) { return document.getElementById(t.getAttribute('aria-controls')); });
+    function select(i, focus) {
+      tabs.forEach(function (t, k) {
+        var on = k === i;
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+        t.tabIndex = on ? 0 : -1;
+        panels[k].hidden = !on;
+      });
+      if (focus) tabs[i].focus();
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { select(i, false); });
+      t.addEventListener('keydown', function (e) {
+        var n = tabs.length, j = null;
+        if (e.key === 'ArrowRight') j = (i + 1) % n;
+        if (e.key === 'ArrowLeft') j = (i - 1 + n) % n;
+        if (e.key === 'Home') j = 0;
+        if (e.key === 'End') j = n - 1;
+        if (j !== null) { e.preventDefault(); select(j, true); }
+      });
     });
-    links.addEventListener('click', function (e) {
-      if (e.target.tagName === 'A') { links.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
-    });
-  }
-
-  var items = document.querySelectorAll('.reveal');
-  if (!('IntersectionObserver' in window)) {
-    items.forEach(function (el) { el.classList.add('in'); });
-    return;
-  }
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (en) {
-      if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
-    });
-  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-  items.forEach(function (el) { io.observe(el); });
+    select(0, false);
+  });
 })();

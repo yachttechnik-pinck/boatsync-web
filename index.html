@@ -1,466 +1,134 @@
 <!doctype html>
-<html lang="de">
+<html lang="en" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>boatsync – Apps für Segler und Eigner</title>
-<meta name="description" content="boatsync entwickelt Apps für Yachten: Bordinstrumente live, Logbuch mit CSV-Export, geführte Kalibrierung von Kompass, Logge und Wind sowie Überwachung von Lithium-Bordbatterien. Von Yachttechnik Pinck.">
-<meta name="theme-color" content="#070a0d">
+<title>boatsync: iPhone apps that check your instruments and batteries</title>
+<meta name="description" content="BoatSync reads your instruments over the onboard Wi-Fi and calibrates compass, log and wind. Battery Monitor shows your lithium bank over Bluetooth.">
+<meta name="theme-color" content="#1a1d21">
 <link rel="canonical" href="https://boatsync.cloud/">
-<link rel="alternate" hreflang="de" href="https://boatsync.cloud/">
-<link rel="alternate" hreflang="en" href="https://boatsync.cloud/en/">
+<link rel="alternate" hreflang="de" href="https://boatsync.cloud/de/">
+<link rel="alternate" hreflang="en" href="https://boatsync.cloud/">
 <link rel="alternate" hreflang="x-default" href="https://boatsync.cloud/">
+<meta property="og:title" content="boatsync: iPhone apps that check your instruments and batteries">
+<meta property="og:description" content="BoatSync reads your instruments over the onboard Wi-Fi and calibrates compass, log and wind. Battery Monitor shows your lithium bank over Bluetooth.">
+<meta property="og:image" content="https://boatsync.cloud/assets/img/1_live.jpg">
 <link rel="icon" href="assets/img/icon-boatsync.png">
 <link rel="apple-touch-icon" href="assets/img/icon-boatsync.png">
-<meta property="og:title" content="boatsync – Apps für Segler und Eigner">
-<meta property="og:description" content="Bordinstrumente, Logbuch und Kalibrierung auf dem iPhone. Privat, ohne Konto.">
-<meta property="og:image" content="https://boatsync.cloud/assets/img/1_live.jpg">
-<meta property="og:url" content="https://boatsync.cloud/">
-<link rel="stylesheet" href="assets/site.css?v=9">
+<link rel="preload" href="assets/fonts/host-grotesk-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=21">
+<script>document.documentElement.classList.replace('no-js', 'js');</script>
 </head>
 <body>
-<a class="skip" href="#inhalt">Zum Inhalt springen</a>
-
+<a class="skip" href="#content">Skip to content</a>
 <header class="nav">
-  <div class="wrap">
-    <a class="brand" href="./" aria-label="boatsync Startseite">
-      <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <circle cx="16" cy="16" r="12.5" stroke="#26313b" stroke-width="3"/>
-        <path d="M16 3.5a12.5 12.5 0 0 1 9.6 4.5" stroke="#38d39f" stroke-width="3" stroke-linecap="round"/>
-        <circle cx="25.6" cy="8" r="2.6" fill="#3ec1f8"/>
-        <path d="M16 9.5c1.9 2.6 2.6 5.6 2.6 8.6 0 2-.3 3.6-.6 4.4h-4c-.3-.8-.6-2.4-.6-4.4 0-3 .7-6 2.6-8.6z" fill="#e8eef2"/>
-      </svg>
-      <span class="brand-word">boatsync<span>.cloud</span></span>
-    </a>
-    <button class="menu-btn" aria-label="Menü" aria-expanded="false" aria-controls="nav-links">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
-    <nav class="nav-links" id="nav-links">
-      <a href="#apps">Apps</a>
-      <a href="#boatsync">BoatSync</a>
-      <a href="#bordbatterie">Battery Monitor</a>
-      <a href="#prinzipien">Prinzipien</a>
-      <a href="support/">Support</a>
-      <a class="nav-cta" href="kontakt/">Kontakt</a>
-    </nav>
-    <a class="lang" href="en/" hreflang="en" lang="en" title="English" aria-label="Switch to English"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M2.5 10h15M10 2.5c2.2 2.2 3.2 4.7 3.2 7.5s-1 5.3-3.2 7.5c-2.2-2.2-3.2-4.7-3.2-7.5s1-5.3 3.2-7.5z"/></svg><span>EN</span></a>
+  <div class="container">
+    <a class="brand" href="" aria-label="boatsync home"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle class="mark-ring" cx="16" cy="16" r="12.5" stroke-width="3"/><path class="mark-arc" d="M16 3.5a12.5 12.5 0 0 1 9.6 4.5" stroke-width="3" stroke-linecap="round"/><circle class="mark-dot" cx="25.6" cy="8" r="2.6"/><path class="mark-mast" d="M16 9.5c1.9 2.6 2.6 5.6 2.6 8.6 0 2-.3 3.6-.6 4.4h-4c-.3-.8-.6-2.4-.6-4.4 0-3 .7-6 2.6-8.6z"/></svg><span>boatsync<span class="tld">.cloud</span></span></a>
+    <nav aria-label="Main"><ul class="nav-links"><li><a href="boatsync/">BoatSync</a></li><li><a href="battery/">Battery Monitor</a></li><li><a href="en/support/">Support</a></li></ul></nav>
+    <a class="lang" href="de/" hreflang="de" lang="de" aria-label="Deutsche Fassung">Deutsch</a>
+    <a class="btn btn--primary" href="https://apps.apple.com/app/battery-monitor-boatsync/id6842947131"><span class="long">Get Battery Monitor</span><span class="short">App Store</span></a>
   </div>
 </header>
 
-<main id="inhalt">
-
-<!-- ========== HERO ========== -->
-<section class="hero chart-grid">
-  <div class="wrap">
-    <div>
-      <span class="eyebrow">Software für Yachten</span>
-      <h1>Was dein Boot misst, <em>klar</em> auf deinem iPhone.</h1>
-      <p class="lead">boatsync entwickelt Apps für Segler und Eigner: Instrumente live ablesen, jeden Segeltag aufzeichnen, Kompass, Logge und Wind sauber kalibrieren und die Bordbatterie im Blick behalten. Entwickelt an Bord, erprobt auf See.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#boatsync">BoatSync entdecken
-          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12M11 5l5 5-5 5"/></svg>
-        </a>
-        <a class="btn btn-ghost" href="#apps">Alle Apps</a>
+<main id="content">
+  <section class="hero" aria-labelledby="hero-h">
+    <div class="container">
+      <div class="hero__text">
+        <h1 id="hero-h">Your batteries and instruments on iPhone</h1>
+        <p class="lead">Battery Monitor is on the App Store. BoatSync comes next.</p>
+        <p class="hero__actions"><a class="btn btn--primary" href="https://apps.apple.com/app/battery-monitor-boatsync/id6842947131">Download on the App Store</a> <a class="link" href="boatsync/">See BoatSync</a></p>
       </div>
-      <div class="hero-meta">
-        <div><strong>0</strong>Konten, Tracking, Werbung</div>
-        <div><strong>4</strong>geführte Kalibrierungen</div>
-        <div><strong>NMEA&nbsp;0183</strong>und B&amp;G H5000</div>
+      <div class="hero__screens">
+        <figure class="shot "><img src="assets/img/bat-en-1_overview.jpg" alt="Battery Monitor overview: house battery at 78 percent, 24 hours 23 minutes left" width="660" height="1338" fetchpriority="high" decoding="async"><figcaption>Battery Monitor, on the App Store</figcaption></figure>
+        <figure class="shot "><img src="assets/img/1_live.jpg" alt="BoatSync live view: wind rose with true wind angle 45 degrees, boat speed 4.73 knots and further readings" width="660" height="1434" fetchpriority="high" decoding="async"><figcaption>BoatSync, coming to the App Store</figcaption></figure>
       </div>
     </div>
+  </section>
 
-    <div class="hero-visual">
-      <svg class="hero-ring" viewBox="0 0 600 600" fill="none" aria-hidden="true">
-        <circle cx="300" cy="300" r="290" stroke="rgba(160,190,210,.08)"/>
-        <circle cx="300" cy="300" r="240" stroke="rgba(160,190,210,.10)" stroke-dasharray="2 10"/>
-        <g stroke="rgba(160,190,210,.22)">
-          <line x1="300" y1="10" x2="300" y2="34"/><line x1="300" y1="566" x2="300" y2="590"/>
-          <line x1="10" y1="300" x2="34" y2="300"/><line x1="566" y1="300" x2="590" y2="300"/>
-        </g>
-        <g class="wind">
-          <path d="M300 10 A290 290 0 0 1 505 95" stroke="#38d39f" stroke-opacity=".55" stroke-width="2"/>
-          <path d="M300 10 A290 290 0 0 0 95 95" stroke="#f0a832" stroke-opacity=".45" stroke-width="2"/>
-          <circle cx="505" cy="95" r="5" fill="#3ec1f8"/>
-        </g>
-        <text x="300" y="58" fill="rgba(169,182,192,.6)" font-family="Barlow SC, sans-serif" font-size="15" text-anchor="middle" letter-spacing="2">000°</text>
-      </svg>
-      <div class="phone">
-        <img src="assets/img/1_live.jpg" alt="BoatSync Live-Ansicht mit Windanzeige, TWA 45 Grad, Bootsgeschwindigkeit 4,73 Knoten und weiteren Instrumentenwerten" width="660" height="1434">
+  <section class="section--l" aria-labelledby="bat-h">
+    <div class="container split">
+      <div class="split__text">
+        <h2 id="bat-h">Know how long your power lasts</h2>
+        <p class="lead">Battery Monitor finds your lithium battery over Bluetooth and works out its protocol by itself.</p>
+        <ul class="facts"><li>State of charge, time left, current and power, live</li><li>Every cell voltage, cycles and health</li><li>Several boats, each battery by name</li><li>Red night mode for the cockpit</li></ul>
+        <p><a class="link" href="battery/">More about Battery Monitor</a></p>
+        <p class="caption">For iPhone with iOS 15 or later, in English and German.</p>
+      </div>
+      <div class="split__screens">
+        <figure class="shot "><img src="assets/img/bat-en-3_cells.jpg" alt="Battery Monitor cell voltages of a house battery, four cells around 3.32 volts" width="660" height="1338" loading="lazy" decoding="async"></figure>
+        <figure class="shot "><img src="assets/img/bat-en-2_batteries.jpg" alt="Battery Monitor list of batteries on a sailboat and a camper" width="660" height="1338" loading="lazy" decoding="async"></figure>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<hr class="rule">
-
-<!-- ========== APPS ========== -->
-<section class="section" id="apps">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">Die Apps</span>
-      <h2>Zwei Werkzeuge. Ein Anspruch an Genauigkeit.</h2>
-      <p class="lead">Jede boatsync-App löst eine Aufgabe an Bord, und zwar vollständig. Ruhige Oberflächen, die auch nachts im Cockpit lesbar sind, und Werte, denen man trauen kann.</p>
-    </div>
-
-    <div class="apps-grid">
-      <a class="app-card reveal" href="#boatsync">
-        <div class="top">
-          <img class="icon" src="assets/img/icon-boatsync.png" alt="" width="72" height="72">
-          <span class="badge"><i></i>Bald im App Store</span>
-        </div>
-        <h3>BoatSync</h3>
-        <p>Instrumente, Logbuch und Kalibrierung. Liest Wind, Fahrt, Kurs und Tiefe aus dem Bord-WLAN, zeichnet jeden Segeltag auf und führt Schritt für Schritt durch die Kalibrierung deiner Geber.</p>
-        <div class="tags"><span>Live-Anzeige</span><span>Logbuch &amp; CSV</span><span>Kompass</span><span>Logge</span><span>Wind</span></div>
-        <span class="more">Mehr zu BoatSync <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12M11 5l5 5-5 5"/></svg></span>
-      </a>
-
-      <a class="app-card reveal" href="#bordbatterie">
-        <div class="top">
-          <img class="icon" src="assets/img/icon-battery.png" alt="" width="72" height="72">
-          <span class="badge"><i></i>Jetzt im App Store</span>
-        </div>
-        <h3>Battery Monitor</h3>
-        <p>Lithium-Batterien über Bluetooth finden, das Protokoll automatisch erkennen und Ladezustand, Restlaufzeit, Strom und Zellspannungen live sehen. Für alle Batterien an Bord, nach Boot sortiert.</p>
-        <div class="tags"><span>Bluetooth</span><span>Auto-Erkennung</span><span>Zellspannungen</span><span>Nachtmodus</span></div>
-        <span class="more">Mehr zu Battery Monitor <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12M11 5l5 5-5 5"/></svg></span>
-      </a>
-    </div>
-  </div>
-</section>
-
-<hr class="rule">
-
-<!-- ========== BOATSYNC ========== -->
-<section class="section" id="boatsync">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">BoatSync</span>
-      <h2>Instrumente. Logbuch. Kalibrierung.</h2>
-      <p class="lead">BoatSync verbindet sich mit dem WLAN deiner Bordelektronik und macht aus den Rohdaten drei Dinge, die an Bord wirklich zählen.</p>
-    </div>
-
-    <div class="feature reveal" style="--kc: var(--sea); --glow: rgba(56,211,159,.16)">
-      <div>
-        <span class="k">01 · Live</span>
-        <h3>Die Windanzeige, die man auf einen Blick versteht.</h3>
-        <p class="muted">Wahrer und scheinbarer Wind in einer Rose, darunter die Werte nach Gruppen geordnet: Fahrt, Kurs, Wind und Wasser. Große, ruhige Ziffern, die auch bei Seegang lesbar bleiben.</p>
-        <ul class="checks">
-          <li><strong>TWA, AWA und TWS</strong> in der Rose, dazu BSP, SOG, VMG, HDG, COG, TWD, AWS, Tiefe und Wassertemperatur</li>
-          <li><strong>Kein veralteter Wert:</strong> fehlt ein aktueller Messwert, steht dort ein Strich statt einer alten Zahl</li>
-          <li><strong>Nachtmodus in Rot,</strong> der die Dunkeladaption schont; der Bildschirm bleibt an</li>
-        </ul>
-      </div>
-      <div class="feature-media"><div class="phone sm"><img src="assets/img/1_live.jpg" alt="Live-Ansicht von BoatSync" loading="lazy" width="660" height="1434"></div></div>
-    </div>
-
-    <div class="feature flip reveal" style="--kc: var(--amber); --glow: rgba(240,168,50,.13)">
-      <div>
-        <span class="k">02 · Logbuch</span>
-        <h3>Jeder Segeltag, sauber aufgezeichnet.</h3>
-        <p class="muted">BoatSync schreibt mit, auf Wunsch automatisch ab einem Knoten Fahrt. Danach siehst du Dauer, Strecke und Höchstfahrt je Tag und nimmst die Daten mit, wohin du willst.</p>
-        <ul class="checks">
-          <li><strong>CSV-Export</strong> für Excel, Numbers oder Python, mit korrigierten und unkorrigierten Werten</li>
-          <li><strong>Vollständiger NMEA-Rohlog</strong> je Tag, für eigene Auswertungen und zum Abspielen</li>
-          <li><strong>Teilen-Menü</strong> von iOS: Mail, AirDrop oder die Dateien-App</li>
-        </ul>
-      </div>
-      <div class="feature-media"><div class="phone sm"><img src="assets/img/2_logbuch.jpg" alt="Logbuch von BoatSync mit aufgezeichneten Segeltagen" loading="lazy" width="660" height="1434"></div></div>
-    </div>
-
-    <div class="feature reveal" style="--kc: var(--sky); --glow: rgba(62,193,248,.14)">
-      <div>
-        <span class="k">03 · Kalibrierung</span>
-        <h3>Ehrliche Instrumente, Schritt für Schritt.</h3>
-        <p class="muted">Eine falsche Logge verfälscht den wahren Wind, ein verdrehter Kompass jede Strömungsberechnung. BoatSync wertet deine Aufzeichnungen aus, rechnet den Strom heraus und sagt dir, welchen Wert du im Gerät einträgst.</p>
-        <ul class="checks">
-          <li><strong>Vorher/Nachher</strong> zeigt die Wirkung jeder Korrektur, bevor du sie übernimmst</li>
-          <li><strong>Historie:</strong> BoatSync merkt sich, was wann im Gerät eingetragen wurde, und rechnet ältere Aufnahmen richtig</li>
-          <li><strong>Zwei Stufen:</strong> Einsteiger mit Eintrag im Kartenplotter, Ambitioniert mit Tabellen für Performance-Prozessoren</li>
-        </ul>
-      </div>
-      <div class="feature-media"><div class="phone sm"><img src="assets/img/3_kompass.jpg" alt="Kompass-Kalibrierung in BoatSync" loading="lazy" width="660" height="1434"></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ========== KALIBRIERTAFEL ========== -->
-<section class="section" style="padding-top: 0">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">Was kalibriert wird</span>
-      <h2>Vier Geber. Vier saubere Ergebnisse.</h2>
-    </div>
-    <div class="cal-grid reveal">
-      <div class="cal">
-        <span class="lbl">Kompass</span>
-        <div class="v num">+2,5<small>°</small></div>
-        <h3>Ausrichtungsfehler und Deviationsgüte</h3>
-        <p>Aus zwei Kreisen unter Motor. Der Strom wird aus ganzen Kreisen geschätzt und herausgerechnet.</p>
-      </div>
-      <div class="cal">
-        <span class="lbl">Logge</span>
-        <div class="v num">×1,053</div>
-        <h3>Korrekturfaktor aus Gegenkursen</h3>
-        <p>Vergleicht die Fahrt durchs Wasser mit der Fahrt über Grund in Kursrichtung, damit Querstrom herausfällt.</p>
-      </div>
-      <div class="cal">
-        <span class="lbl">Windgeber</span>
-        <div class="v num">AWA</div>
-        <h3>Schätzung des AWA-Offsets</h3>
-        <p>Aus dem Vergleich des scheinbaren Windwinkels auf beiden Bugen bei gleicher Fahrt. Deutlich als Schätzung gekennzeichnet.</p>
-      </div>
-      <div class="cal">
-        <span class="lbl">Wahrer Wind</span>
-        <div class="v num">TWA</div>
-        <h3>Korrektur aus Wenden und Halsen</h3>
-        <p>Als Einzelwert oder als Tabelle nach Windstärke, Ausreißer werden verworfen.</p>
+  <section class="section" aria-labelledby="works-h">
+    <div class="container">
+      <div class="head head--split"><h2 id="works-h">Works with what is on board</h2><p class="lead">No new hardware for BoatSync if your boat already sends NMEA 0183 over Wi-Fi.</p></div>
+      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="works-h">
+        <table><thead><tr><th scope="col">On board</th><th scope="col">How it connects</th><th scope="col">App</th></tr></thead><tbody><tr><th scope="row">Chartplotter with Wi-Fi</th><td>NMEA 0183 over TCP or UDP. BoatSync scans the network and finds the source.</td><td class="app">BoatSync</td></tr><tr><th scope="row">B&amp;G H5000</th><td>Direct connection to the processor, with leeway, heel and rudder angle on top.</td><td class="app">BoatSync</td></tr><tr><th scope="row">NMEA 2000 without Wi-Fi</th><td>A small gateway does it, for example from Yacht Devices, Actisense, Digital Yacht, Quark-elec, Vesper or a Signal K server.</td><td class="app">BoatSync</td></tr><tr><th scope="row">Lithium battery with BMS</th><td>Bluetooth. The app detects the protocol itself: JBD, LiTime, Daly, JK, Offgridtec and 54 protocols in total.</td><td class="app">Battery Monitor</td></tr><tr><th scope="row">Victron SmartShunt, BMV, MultiPlus</th><td>Bluetooth Instant Readout with the device key, read only.</td><td class="app">Battery Monitor</td></tr></tbody></table>
       </div>
     </div>
-    <p class="muted" style="font-size: 14px; margin-top: 16px;">Beispielwerte aus dem eingebauten Demo-Törn.</p>
+  </section>
 
-    <div class="sources">
-      <div class="source reveal">
-        <span class="proto">TCP · UDP</span>
-        <h3>NMEA 0183 im Bord-WLAN</h3>
-        <p>Läuft mit jedem NMEA-0183-Server im Bord-WLAN, ob Kartenplotter oder WLAN-Gateway am NMEA-2000- oder NMEA-0183-Netz. Netzsuche inklusive.</p>
+  <section class="section--band" aria-labelledby="tour-h">
+    <div class="container">
+      <div class="head"><h2 id="tour-h">BoatSync, tab by tab</h2></div>
+      <div class="switch" data-switch>
+        <div class="switch__tabs" role="tablist" aria-label="BoatSync, tab by tab"><button role="tab" id="tab-0" aria-controls="tp-0" aria-selected="true">Logbook</button><button role="tab" id="tab-1" aria-controls="tp-1" aria-selected="false" tabindex="-1">Compass</button><button role="tab" id="tab-2" aria-controls="tp-2" aria-selected="false" tabindex="-1">True wind</button><button role="tab" id="tab-3" aria-controls="tp-3" aria-selected="false" tabindex="-1">Sources</button></div>
+        <div class="panel" role="tabpanel" id="tp-0" aria-labelledby="tab-0">
+        <figure class="shot "><img src="assets/img/2_logbuch.jpg" alt="BoatSync logbook with four recorded sailing days and a CSV button on each" width="660" height="1434" loading="lazy" decoding="async"></figure>
+        <div class="panel__text"><h3>Every day on the water, recorded</h3><p>Recording starts by itself from one knot if you want. Each day gets duration, distance and top speed, and exports as CSV or the full NMEA raw log.</p></div>
+      </div><div class="panel" role="tabpanel" id="tp-1" aria-labelledby="tab-1">
+        <figure class="shot "><img src="assets/img/3_kompass.jpg" alt="BoatSync compass result: alignment error +2.5 degrees from two circles, deviation quality moderate" width="660" height="1434" loading="lazy" decoding="async"></figure>
+        <div class="panel__text"><h3>Compass from two circles</h3><p>Motor two circles, BoatSync estimates the current from them and removes it. You get the alignment error and how good the deviation is.</p></div>
+      </div><div class="panel" role="tabpanel" id="tp-2" aria-labelledby="tab-2">
+        <figure class="shot "><img src="assets/img/4_twa.jpg" alt="BoatSync true wind correction: minus 2.5 degrees upwind from 11 tacks, with a table by wind speed for the H5000" width="660" height="1434" loading="lazy" decoding="async"></figure>
+        <div class="panel__text"><h3>True wind from tacks and gybes</h3><p>BoatSync compares the wind direction before and after each manoeuvre. The result is one value for the chartplotter or a table by wind speed for a performance processor.</p></div>
+      </div><div class="panel" role="tabpanel" id="tp-3" aria-labelledby="tab-3">
+        <figure class="shot "><img src="assets/img/5_quellen.jpg" alt="BoatSync sources: simulator and B&amp;G Zeus over TCP, with the preferred source for each value" width="660" height="1434" loading="lazy" decoding="async"></figure>
+        <div class="panel__text"><h3>Several sources, one display</h3><p>Pick the source for each value. If one drops out, the next takes over. BoatSync only reads and never writes to your network.</p></div>
       </div>
-      <div class="source reveal">
-        <span class="proto">WEBSOCKET</span>
-        <h3>B&amp;G H5000</h3>
-        <p>Direkte Verbindung zum H5000-Prozessor, mit zusätzlichen Werten wie Abdrift, Krängung und Ruderlage.</p>
       </div>
-      <div class="source reveal">
-        <span class="proto">FAILOVER</span>
-        <h3>Mehrere Quellen, eine Anzeige</h3>
-        <p>Quellenwahl je Messgröße, mit automatischer Reserve, wenn eine Quelle ausfällt. BoatSync liest nur und schreibt nichts ins Bordnetz.</p>
-      </div>
+      <p class="caption"><a class="link" href="boatsync/">Everything BoatSync does</a></p>
     </div>
+  </section>
 
-    <div class="gateway reveal">
-      <div class="gateway-text">
-        <span class="proto">WLAN-GATEWAYS</span>
-        <h3>Kein Plotter mit WLAN? Ein Gateway genügt.</h3>
-        <p>Viele Boote haben ein NMEA-2000- oder NMEA-0183-Netz, aber keinen Plotter mit WLAN. Dafür gibt es eine ganze Reihe kleiner WLAN-Gateways und Bordserver. Sie hängen am Instrumentennetz, spannen ein eigenes WLAN auf oder treten deinem bei und geben die Daten als NMEA 0183 über TCP oder UDP aus. Genau das liest BoatSync.</p>
-      </div>
-      <div class="gateway-list">
-        <span class="gateway-lbl">Zum Beispiel von</span>
-        <div class="brands">
-          <span>Yacht Devices</span><span>Actisense</span><span>Digital Yacht</span><span>Quark-elec</span><span>Vesper</span><span>Signal K / OpenPlotter</span><span>Plotter mit WLAN-Ausgabe</span>
-        </div>
-        <p class="gateway-note">Wichtig ist nur, dass das Gerät NMEA 0183 über TCP oder UDP ins WLAN sendet. Bei Gateways am NMEA-2000-Netz heißt die Einstellung meist „NMEA-0183-Umwandlung“ oder „NMEA 0183 über WLAN“.</p>
-      </div>
+  <section class="section" aria-labelledby="read-h">
+    <div class="container">
+      <div class="head head--split"><h2 id="read-h">What calibration hands you</h2><p class="lead">One value per sensor, with the effect shown before you enter it.</p></div>
+      <div class="panels"><div><h3>Compass</h3><p class="reading">+2.5<small>°</small></p><p><strong>Alignment error.</strong> From two circles under engine, current removed.</p></div><div><h3>Log</h3><p class="reading">×1.053</p><p><strong>Speed factor.</strong> From reciprocal courses, so cross current drops out.</p></div><div><h3>Wind sensor</h3><p class="reading">±<small>°</small></p><p><strong>Offset estimate.</strong> From the apparent wind angle on both tacks at equal speed.</p></div><div><h3>True wind</h3><p class="reading">−2.5<small>°</small></p><p><strong>TWA correction upwind.</strong> From 11 tacks, as one value or a table by wind speed.</p></div></div>
+      <p class="caption">Example values from the demo passage built into the app.</p>
     </div>
-  </div>
-</section>
+  </section>
 
-<hr class="rule">
-
-<!-- ========== BORDBATTERIE ========== -->
-<section class="section battery" id="bordbatterie">
-  <div class="wrap bat-layout">
-    <div class="reveal">
-      <span class="eyebrow">Battery Monitor · jetzt im App Store</span>
-      <h2 style="margin: 18px 0 20px">Wissen, wie lange der Strom noch reicht.</h2>
-      <p class="lead">Die Battery-Monitor-App findet Lithium-Batterien über Bluetooth, erkennt das Protokoll des Batteriemanagements selbst und zeigt alles, was zählt: vom Ladezustand bis zur einzelnen Zelle.</p>
-      <ul class="checks">
-        <li><strong>Erkennung in drei Stufen:</strong> Werbedaten, GATT-Aufbau und Testabfrage, ohne dass du das Protokoll kennen musst</li>
-        <li><strong>Ladezustand, Restlaufzeit,</strong> Leistung, Strom, Spannung, Temperatur und Restkapazität live</li>
-        <li><strong>Details:</strong> Zellspannungen, Zyklen, Zustand und Lade-/Entladefreigaben</li>
-        <li><strong>Mehrere Boote:</strong> Batterien mit Namen speichern, etwa Service-, Starter- oder Ankerwindenbatterie</li>
-      </ul>
-      <div class="brands" aria-label="Unterstützte Batteriemanagement-Systeme">
-        <span>JBD / Xiaoxiang</span><span>LiTime / Redodo</span><span>Daly</span><span>JK BMS</span><span>Offgridtec</span><span>+ Erkennung von 54 Protokollen</span>
-      </div>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="https://apps.apple.com/de/app/battery-monitor-boatsync/id6842947131">Im App Store laden
-          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12M11 5l5 5-5 5"/></svg>
-        </a>
-      </div>
+  <section class="section" aria-labelledby="never-h">
+    <div class="container">
+      <div class="head"><h2 id="never-h">What the apps never do</h2></div>
+      <ul class="rows"><li><h3>Ask for an account</h3><p>No sign-up, no tracking, no ads. Your data stays on your iPhone until you export it.</p></li><li><h3>Need the internet</h3><p>They talk to your electronics over the boat’s Wi-Fi or Bluetooth. No signal offshore changes nothing.</p></li><li><h3>Write to your network</h3><p>They only read. You enter a correction in your own chartplotter or processor.</p></li><li><h3>Replace approved instruments</h3><p>They are aids for display, recording and analysis, not navigation instruments.</p></li></ul>
     </div>
+  </section>
 
-    <div class="bat-panel reveal" aria-label="Beispielansicht einer Batterie">
-      <div class="bat-head"><h3>Servicebatterie</h3><span>LiFePO₄ · 200 Ah</span></div>
-      <div class="soc">82<small>%</small></div>
-      <span class="muted" style="font-size: 15px">noch etwa <span class="num" style="font-size: 18px; color: var(--text)">31 h</span> bei aktuellem Verbrauch</span>
-      <div class="bat-bar"><i></i></div>
-      <div class="bat-stats">
-        <div><b>−5,2</b><span>Ampere</span></div>
-        <div><b>13,28</b><span>Volt</span></div>
-        <div><b>69</b><span>Watt</span></div>
+  <section class="section--l close" aria-labelledby="close-h">
+    <div class="container">
+      <div class="close__text">
+        <h2 id="close-h">Try it with the demo battery</h2>
+        <p class="lead">It is built into Battery Monitor and shows every view with simulated values.</p>
+        <p><a class="btn btn--primary" href="https://apps.apple.com/app/battery-monitor-boatsync/id6842947131">Download on the App Store</a></p>
       </div>
-      <div class="bat-cells">
-        <div><span>Zelle 1</span>3,321</div>
-        <div><span>Zelle 2</span>3,319</div>
-        <div><span>Zelle 3</span>3,322</div>
-        <div><span>Zelle 4</span>3,318</div>
-      </div>
-      <p class="bat-note">Darstellung mit der eingebauten Demo-Batterie.</p>
+      <figure class="shot "><img src="assets/img/bat-en-6_night.jpg" alt="Battery Monitor in red night mode, 78 percent state of charge" width="660" height="1338" loading="lazy" decoding="async"></figure>
     </div>
-  </div>
-</section>
-
-<hr class="rule">
-
-<!-- ========== PRINZIPIEN ========== -->
-<section class="section" id="prinzipien">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">Prinzipien</span>
-      <h2>Gebaut wie gute Bordausrüstung.</h2>
-      <p class="lead">Zuverlässig, verständlich und ohne Abhängigkeiten, die man auf See nicht brauchen kann. Und vor allem: für Segler gemacht, nicht für Programmierer.</p>
-    </div>
-    <figure class="story reveal">
-      <blockquote>Ich beschäftige mich seit vielen Jahren mit Yachtelektronik und segle intensiv Regatta. Kalibrierung und Navigation waren dabei immer ein Thema, und jedes Mal hatte ich es mit tiefen, aufwendigen Programmen zu tun: Rohdaten, Konfigurationsdateien, Fachbegriffe ohne Erklärung. Für alle, die technikaffin sind, aber nicht programmieren wollen, gab es nichts, das einfach funktioniert. Genau das wollte ich ändern.</blockquote>
-      <figcaption><strong>Lorenz Pinck</strong> · Regattasegler, Yachtelektroniker und Gründer von Yachttechnik Pinck</figcaption>
-    </figure>
-    <div class="principles">
-      <div class="principle reveal">
-        <svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="13" width="18" height="12" rx="2.5"/><path d="M10 13V9.5a5 5 0 0 1 10 0V13"/></svg>
-        <h3>Deine Daten bleiben bei dir</h3>
-        <p>Kein Konto, kein Tracking, keine Werbung. Alles wird auf deinem Gerät gespeichert und verlässt es nur, wenn du selbst exportierst.</p>
-      </div>
-      <div class="principle reveal">
-        <svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5a16 16 0 0 1 22 0"/><path d="M8 16.5a10 10 0 0 1 14 0"/><path d="M12 20.5a4.5 4.5 0 0 1 6 0"/><circle cx="15" cy="24" r="1" fill="currentColor"/></svg>
-        <h3>Funktioniert ohne Internet</h3>
-        <p>Die Apps sprechen direkt mit deiner Elektronik, über das WLAN an Bord oder Bluetooth. Kein Netz auf See ist kein Problem.</p>
-      </div>
-      <div class="principle reveal">
-        <svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 4l9 3.5v7c0 6-4 9.5-9 11.5-5-2-9-5.5-9-11.5v-7z"/><path d="M11 15l3 3 5-6"/></svg>
-        <h3>Nur lesend</h3>
-        <p>boatsync schreibt nichts in dein Bordnetz und schaltet nichts. Korrekturen trägst du bewusst selbst im Gerät ein.</p>
-      </div>
-      <div class="principle reveal">
-        <svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="15" r="10.5"/><path d="M15 4.5v3M15 22.5v3M4.5 15h3M22.5 15h3"/><path d="M18.5 11.5l-2 5-5 2 2-5z"/></svg>
-        <h3>Auf See erprobt</h3>
-        <p>Jede Funktion wird an Bord einer Segelyacht mit echter Elektronik entwickelt und getestet, nicht nur im Simulator.</p>
-      </div>
-      <div class="principle reveal">
-        <svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h18a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-9l-5 4v-4H6a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2z"/><path d="M10 13h10M10 17h6"/></svg>
-        <h3>Verständlich ohne Programmierkenntnisse</h3>
-        <p>Ob leicht oder tief technikaffin: Du brauchst weder Konfigurationsdateien noch Fachchinesisch. BoatSync spricht Seglersprache, nicht die Sprache von Entwicklern.</p>
-      </div>
-      <div class="principle reveal">
-        <svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="22" r="2.5"/><circle cx="15" cy="15" r="2.5"/><circle cx="23" cy="8" r="2.5"/><path d="M9 20.5l4-4M17 13.5l4-4"/></svg>
-        <h3>Geführt statt Rohdaten</h3>
-        <p>Die App sagt dir, welche Fahrt du machen sollst, prüft, ob die Messung taugt, und nennt am Ende einen Wert zum Eintragen. Schätzungen sind klar als solche markiert.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<hr class="rule">
-
-<!-- ========== ÜBER ========== -->
-<section class="section" id="ueber">
-  <div class="wrap about">
-    <div class="reveal">
-      <span class="eyebrow">Über boatsync</span>
-      <blockquote style="margin-top: 26px">Wir bauen die Software, die wir an Bord selbst vermisst haben: präzise, ruhig und ehrlich zu dem, was sie weiß und was nicht.</blockquote>
-      <p class="cite">Yachttechnik Pinck</p>
-    </div>
-    <div class="reveal">
-      <p class="lead" style="margin-top: 0">boatsync ist die App-Marke von Yachttechnik Pinck. Wir verbinden langjährige Erfahrung in Yachtelektronik und Regattasport mit moderner App-Entwicklung für iPhone und Android.</p>
-      <p class="muted">Am Anfang stand eine einfache Frage: Stimmen die Instrumente an Bord eigentlich? Aus der Antwort ist BoatSync entstanden. Die Battery-Monitor-App folgt demselben Gedanken für die Energieversorgung. Beide Apps werden an Bord einer Segelyacht mit B&amp;G-Elektronik entwickelt und erprobt.</p>
-      <div class="facts">
-        <div><span>Anbieter</span>Yachttechnik Pinck</div>
-        <div><span>Plattformen</span>iPhone, Android geplant</div>
-        <div><span>Getestet mit</span>B&amp;G Zeus, Vulcan, H5000</div>
-        <div><span>App-Sprache</span>Deutsch, Englisch geplant</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<hr class="rule">
-
-<!-- ========== FAQ ========== -->
-<section class="section" id="faq">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">Häufige Fragen</span>
-      <h2>Gut zu wissen.</h2>
-    </div>
-    <div class="faq reveal">
-      <details>
-        <summary>Mit welcher Bordelektronik funktioniert BoatSync?</summary>
-        <p>Mit jedem Gerät, das NMEA-0183-Daten über TCP oder UDP ins Bord-WLAN sendet, zum Beispiel viele Kartenplotter und WLAN-Gateways am NMEA-2000- oder NMEA-0183-Netz, etwa von Yacht Devices, Actisense, Digital Yacht oder Quark-elec, sowie Signal-K-Server. Getestet ist BoatSync mit B&amp;G Zeus, Vulcan und H5000. Den H5000-Prozessor kann BoatSync zusätzlich direkt abfragen.</p>
-      </details>
-      <details>
-        <summary>Brauche ich ein Konto oder eine Internetverbindung?</summary>
-        <p>Nein. Die Apps arbeiten vollständig lokal. Eine Internetverbindung ist weder für die Anzeige noch für die Aufzeichnung oder Kalibrierung nötig.</p>
-      </details>
-      <details>
-        <summary>Verändert die App Einstellungen an meinen Instrumenten?</summary>
-        <p>Nein. boatsync-Apps lesen nur. Ergebnisse der Kalibrierung trägst du selbst im Kartenplotter oder Prozessor ein. BoatSync merkt sich, wann du das getan hast.</p>
-      </details>
-      <details>
-        <summary>Kann ich BoatSync ohne Boot ausprobieren?</summary>
-        <p>Ja. Ein eingebauter Simulator spielt einen aufgezeichneten Segeltörn ab, und im Logbuch lassen sich Demo-Segeltage laden, mit denen auch alle Kalibrierungen funktionieren.</p>
-      </details>
-      <details>
-        <summary>Ersetzt BoatSync zugelassene Navigationsinstrumente?</summary>
-        <p>Nein. Die Apps sind Hilfsmittel zur Anzeige, Aufzeichnung und Auswertung. Sie sind kein Navigationsinstrument und ersetzen keine zugelassene Bordelektronik und keine seemännische Sorgfalt.</p>
-      </details>
-      <details>
-        <summary>Wann erscheinen die Apps?</summary>
-        <p><a href="https://apps.apple.com/de/app/battery-monitor-boatsync/id6842947131">Battery Monitor</a> ist im App Store erhältlich. BoatSync befindet sich im Test an Bord und erscheint zunächst für das iPhone im App Store. Wer informiert werden möchte, schreibt uns kurz eine Mail.</p>
-      </details>
-    </div>
-  </div>
-</section>
-
-<!-- ========== CTA / KONTAKT ========== -->
-<section id="kontakt">
-  <div class="wrap">
-    <div class="cta-box reveal">
-      <span class="eyebrow">Kontakt</span>
-      <h2>Fragen, Wünsche oder eine Elektronik, die wir testen sollen?</h2>
-      <p class="lead">Wir freuen uns über Nachrichten von Seglern, Eignern und Fachbetrieben.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="kontakt/">Nachricht schreiben</a>
-        <a class="btn btn-ghost" href="mailto:info@boatsync.cloud">info@boatsync.cloud</a>
-      </div>
-    </div>
-  </div>
-</section>
-
+  </section>
 </main>
-
-<footer>
-  <div class="wrap">
-    <div class="foot">
-      <div>
-        <a class="brand" href="./">
-          <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
-            <circle cx="16" cy="16" r="12.5" stroke="#26313b" stroke-width="3"/>
-            <path d="M16 3.5a12.5 12.5 0 0 1 9.6 4.5" stroke="#38d39f" stroke-width="3" stroke-linecap="round"/>
-            <circle cx="25.6" cy="8" r="2.6" fill="#3ec1f8"/>
-            <path d="M16 9.5c1.9 2.6 2.6 5.6 2.6 8.6 0 2-.3 3.6-.6 4.4h-4c-.3-.8-.6-2.4-.6-4.4 0-3 .7-6 2.6-8.6z" fill="#e8eef2"/>
-          </svg>
-          <span class="brand-word">boatsync<span>.cloud</span></span>
-        </a>
-        <p>Apps für Segler und Eigner. Eine Marke von Yachttechnik Pinck.</p>
-      </div>
-      <div>
-        <h4>Apps</h4>
-        <ul><li><a href="#boatsync">BoatSync</a></li><li><a href="#bordbatterie">Battery Monitor</a></li></ul>
-      </div>
-      <div>
-        <h4>Hilfe</h4>
-        <ul><li><a href="kontakt/">Kontaktformular</a></li><li><a href="support/">Support</a></li><li><a href="#faq">Häufige Fragen</a></li><li><a href="mailto:support@boatsync.cloud">support@boatsync.cloud</a></li><li><a href="mailto:info@boatsync.cloud">info@boatsync.cloud</a></li></ul>
-      </div>
-      <div>
-        <h4>Rechtliches</h4>
-        <ul><li><a href="impressum/">Impressum</a></li><li><a href="datenschutz/">Datenschutz</a></li><li><a href="impressum/#haftung">Haftungshinweis</a></li><li><a href="en/" hreflang="en" lang="en">English version</a></li></ul>
-      </div>
+<footer class="footer">
+  <div class="container">
+    <div class="letter">
+      <blockquote><p>I have worked with yacht electronics for many years and race sailboats. Every time calibration came up, I ended up in deep software: raw data, configuration files, jargon without explanation. For sailors who like technology but do not want to write code, nothing simply worked. That is what I set out to change.</p><cite>Lorenz Pinck<span>Racing sailor and founder of Yachttechnik Pinck, Hamburg</span></cite></blockquote>
+      <div class="footer__links"><ul><li><a href="boatsync/">BoatSync</a></li><li><a href="battery/">Battery Monitor</a></li><li><a href="en/support/">Support</a></li><li><a href="en/contact/">Contact</a></li><li><a href="en/imprint/">Legal notice</a></li><li><a href="en/privacy/">Privacy</a></li></ul>
+        <ul><li><a href="mailto:info@boatsync.cloud">info@boatsync.cloud</a></li><li><a href="mailto:support@boatsync.cloud">support@boatsync.cloud</a></li></ul></div>
     </div>
-    <div class="foot-bottom">
-      <span>© 2026 Yachttechnik Pinck</span>
-      <span>Alle genannten Hersteller- und Produktnamen sind Marken ihrer Inhaber und werden nur beschreibend genannt.</span>
-    </div>
+    <div class="footer__legal"><p>boatsync is the app brand of Yachttechnik Pinck, Hamburg.</p><p>© 2026 Yachttechnik Pinck. Manufacturer and product names are trademarks of their owners and are named only to describe compatibility.</p></div>
   </div>
 </footer>
-
-<script src="assets/site.js?v=9"></script>
+<script src="assets/site.js?v=21" defer></script>
 </body>
 </html>
