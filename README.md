@@ -2,15 +2,18 @@
 
 Webseite der App-Marke **boatsync** von Yachttechnik Pinck.
 
-Statisches HTML/CSS/JS ohne Build-Schritt. Schriften (Inter, Barlow Semi Condensed, SIL OFL) liegen lokal unter `assets/fonts`, es gibt keine Cookies und keine externen Anfragen.
+Statisches HTML/CSS/JS ohne Build-Schritt. Schriften (Host Grotesk, Barlow Semi Condensed, SIL OFL) liegen lokal unter `assets/fonts`, es gibt keine Cookies und keine externen Anfragen.
 
 ## Seiten
 
-- `index.html` – Startseite (Apps, BoatSync, Battery Monitor, FAQ, Kontakt)
-- `impressum/` – Impressum und Haftungshinweis
-- `datenschutz/` – Datenschutzerklärung
-- `support/` – Support (auch Support-URL im App Store)
-- `en/` – englische Fassung: `en/`, `en/support/`, `en/imprint/`, `en/privacy/` (Sprachumschalter DE/EN in der Navigation, hreflang-Verweise im Kopf jeder Seite)
+Englisch liegt unter `/`, Deutsch unter `/de/`.
+
+- `/`, `/de/`: Startseite
+- `/battery/`, `/de/battery/`: Battery Monitor
+- `/boatsync/`, `/de/boatsync/`: BoatSync
+- `/support/` (DE, Support-URL im App Store), `/en/support/`
+- `/kontakt/`, `/impressum/`, `/datenschutz/` und `/en/contact/`, `/en/imprint/`, `/en/privacy/`
+- `/en/` leitet auf `/` weiter
 
 Inhaltliche Änderungen immer in beiden Sprachen nachziehen.
 

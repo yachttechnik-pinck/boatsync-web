@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BoatSync: live instruments, logbook and calibration for iPhone</title>
+<meta name="description" content="BoatSync reads NMEA 0183 over the onboard Wi-Fi, records every day on the water and guides you through calibrating compass, log and wind.">
+<meta name="theme-color" content="#1a1d21">
+<link rel="canonical" href="https://boatsync.cloud/boatsync/">
+<link rel="alternate" hreflang="de" href="https://boatsync.cloud/de/boatsync/">
+<link rel="alternate" hreflang="en" href="https://boatsync.cloud/boatsync/">
+<link rel="alternate" hreflang="x-default" href="https://boatsync.cloud/boatsync/">
+<meta property="og:title" content="BoatSync: live instruments, logbook and calibration for iPhone">
+<meta property="og:description" content="BoatSync reads NMEA 0183 over the onboard Wi-Fi, records every day on the water and guides you through calibrating compass, log and wind.">
+<meta property="og:image" content="https://boatsync.cloud/assets/img/1_live.jpg">
+<link rel="icon" href="../assets/img/icon-boatsync.png">
+<link rel="apple-touch-icon" href="../assets/img/icon-boatsync.png">
+<link rel="preload" href="../assets/fonts/host-grotesk-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=23">
+<script>document.documentElement.classList.replace('no-js', 'js');</script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="nav">
+  <div class="container">
+    <a class="brand" href="../" aria-label="boatsync home"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle class="mark-ring" cx="16" cy="16" r="12.5" stroke-width="3"/><path class="mark-arc" d="M16 3.5a12.5 12.5 0 0 1 9.6 4.5" stroke-width="3" stroke-linecap="round"/><circle class="mark-dot" cx="25.6" cy="8" r="2.6"/><path class="mark-mast" d="M16 9.5c1.9 2.6 2.6 5.6 2.6 8.6 0 2-.3 3.6-.6 4.4h-4c-.3-.8-.6-2.4-.6-4.4 0-3 .7-6 2.6-8.6z"/></svg><span>boatsync<span class="tld">.cloud</span></span></a>
+    <nav aria-label="Main"><ul class="nav-links"><li><a href="../boatsync/" aria-current="page">BoatSync</a></li><li><a href="../battery/">Battery Monitor</a></li><li><a href="../en/support/">Support</a></li></ul></nav>
+    <a class="lang" href="../de/boatsync/" hreflang="de" lang="de" aria-label="Deutsche Fassung">Deutsch</a>
+    <a class="btn btn--primary" href="https://apps.apple.com/app/battery-monitor-boatsync/id6842947131"><span class="long">Get Battery Monitor</span><span class="short">App Store</span></a>
+  </div>
+</header>
+
+<main id="content">
+  <section class="banner" aria-labelledby="page-h">
+    <div class="container">
+      <div class="banner__text"><h1 id="page-h">Your instruments, live and calibrated</h1><p class="lead">An iPhone app that reads NMEA 0183 from the boat’s Wi-Fi.</p></div>
+      <div class="banner__aside"><p>Coming to the App Store. Tested with B&amp;G Zeus, Vulcan and H5000. The app is in German for now, English is prepared.</p><p><a class="btn btn--primary" href="../en/contact/">Write to us</a></p></div>
+    </div>
+  </section>
+  <section class="section--s workbench" aria-label="Your instruments, live and calibrated">
+    <div class="container"><div class="panel">
+        <figure class="shot "><img src="../assets/img/1_live.jpg" alt="BoatSync live view with the wind rose, TWA 45 degrees, and speed, heading, wind and water values below" width="660" height="1434" fetchpriority="high" decoding="async"></figure>
+        <div class="panel__text"><h2 class="h-title">A wind display you read at a glance</h2><p>True and apparent wind in one rose, the other values grouped by speed, heading, wind and water.</p><ul class="facts"><li>TWA, AWA and TWS in the rose, plus BSP, SOG, VMG, HDG, COG, TWD, AWS, depth and water temperature</li><li>A missing reading shows a dash, never an old number</li><li>Red night mode, and the screen stays on</li></ul></div>
+      </div><div class="panel">
+        <figure class="shot "><img src="../assets/img/2_logbuch.jpg" alt="BoatSync logbook with four recorded sailing days" width="660" height="1434" loading="lazy" decoding="async"></figure>
+        <div class="panel__text"><h2 class="h-title">Every day on the water, recorded</h2><p>Recording starts by itself from one knot if you want. Afterwards you see duration, distance and top speed per day.</p><ul class="facts"><li>CSV for Excel, Numbers or Python, with corrected and uncorrected values</li><li>The full NMEA raw log per day, for your own analysis or playback</li><li>Share by Mail, AirDrop or the Files app</li></ul></div>
+      </div><div class="panel">
+        <figure class="shot "><img src="../assets/img/3_kompass.jpg" alt="BoatSync compass result: alignment error +2.5 degrees, deviation quality moderate" width="660" height="1434" loading="lazy" decoding="async"></figure>
+        <div class="panel__text"><h2 class="h-title">Calibrate compass and log</h2><p>A wrong log distorts the true wind, a misaligned compass every current calculation. BoatSync works from your recordings and removes the current.</p><ul class="facts"><li>Compass: alignment error and deviation quality from two circles under engine</li><li>Log: a speed factor from reciprocal courses</li><li>Wind sensor: an estimate of the AWA offset from both tacks, marked as an estimate</li></ul></div>
+      </div><div class="panel">
+        <figure class="shot "><img src="../assets/img/4_twa.jpg" alt="BoatSync true wind correction of minus 2.5 degrees upwind from 11 tacks, with a table by wind speed" width="660" height="1434" loading="lazy" decoding="async"></figure>
+        <div class="panel__text"><h2 class="h-title">True wind from your own tacks</h2><p>BoatSync measures the jump in wind direction at every tack and gybe and works out the correction.</p><ul class="facts"><li>One value for the chartplotter at beginner level</li><li>A table by wind speed for performance processors at advanced level</li><li>Before and after shows the effect, a history keeps what you entered and when</li></ul></div>
+      </div><div class="panel">
+        <figure class="shot "><img src="../assets/img/5_quellen.jpg" alt="BoatSync data sources: simulator and B&amp;G Zeus over TCP, with the preferred source for each value" width="660" height="1434" loading="lazy" decoding="async"></figure>
+        <div class="panel__text"><h2 class="h-title">Several sources, one display</h2><p>BoatSync scans the network, connects to every NMEA 0183 server it finds and lets you pick the source for each value.</p><ul class="facts"><li>NMEA 0183 over TCP or UDP, from a chartplotter or a gateway on NMEA 2000</li><li>Gateways from Yacht Devices, Actisense, Digital Yacht, Quark-elec or Vesper, and Signal K servers</li><li>Direct connection to the B&amp;G H5000 with leeway, heel and rudder angle</li><li>Automatic fallback if a source drops out</li></ul></div>
+      </div></div>
+  </section>
+  <section class="section" aria-labelledby="faq-h">
+    <div class="container faq-wrap">
+      <h2 id="faq-h">Questions before you install</h2>
+      <div class="faq"><details><summary>Which electronics does BoatSync work with?</summary><p>Any device that sends NMEA 0183 over TCP or UDP into the onboard Wi-Fi: many chartplotters, Wi-Fi gateways on NMEA 2000 or NMEA 0183 networks and Signal K servers. BoatSync is tested with B&amp;G Zeus, Vulcan and H5000 and can also query the H5000 processor directly.</p></details><details><summary>Do I need an account or internet?</summary><p>No. Display, recording and calibration all work locally on the iPhone.</p></details><details><summary>Does the app change settings on my instruments?</summary><p>No. It only reads. You enter a calibration result in your chartplotter or processor yourself, and BoatSync remembers when you did.</p></details><details><summary>Can I try it without a boat?</summary><p>Yes. A built-in simulator plays back a recorded passage, and the logbook loads demo sailing days that work with every calibration.</p></details><details><summary>Does BoatSync replace approved navigation instruments?</summary><p>No. It is an aid for display, recording and analysis, not a navigation instrument.</p></details><details><summary>When does it come out?</summary><p>BoatSync is being tested on board and comes to the App Store for iPhone first. Android is planned.</p></details></div>
+    </div>
+  </section>
+  <section class="section--l close" aria-labelledby="close-h">
+    <div class="container">
+      <div class="close__text"><h2 id="close-h">Want to know when BoatSync is out?</h2><p><a class="btn btn--primary" href="../en/contact/">Write to us</a></p></div>
+      <figure class="shot "><img src="../assets/img/1_live.jpg" alt="BoatSync live view with the wind rose, TWA 45 degrees, and speed, heading, wind and water values below" width="660" height="1434" loading="lazy" decoding="async"></figure>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="colophon"><p>boatsync is the app brand of Yachttechnik Pinck, Hamburg.</p><div class="footer__links"><ul><li><a href="../boatsync/">BoatSync</a></li><li><a href="../battery/">Battery Monitor</a></li><li><a href="../en/support/">Support</a></li><li><a href="../en/contact/">Contact</a></li><li><a href="../en/imprint/">Legal notice</a></li><li><a href="../en/privacy/">Privacy</a></li></ul></div></div>
+    <div class="footer__legal"><p>© 2026 Yachttechnik Pinck. Manufacturer and product names are trademarks of their owners and are named only to describe compatibility.</p><p><a href="mailto:info@boatsync.cloud">info@boatsync.cloud</a></p></div>
+  </div>
+</footer>
+<script src="../assets/site.js?v=23" defer></script>
+</body>
+</html>
